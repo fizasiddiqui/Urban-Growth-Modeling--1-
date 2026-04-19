@@ -1,0 +1,16 @@
+location,lat,lng,price_growth,listing_density,rental_demand
+Lower Manhattan,40.7075,-74.0113,85,40,90
+Williamsburg,40.7081,-73.9571,78,65,85
+Astoria,40.7644,-73.9235,62,55,75
+Jersey City,40.7178,-74.0431,72,50,80
+Harlem,40.8116,-73.9465,58,45,70
+Bushwick,40.6944,-73.9213,92,35,88
+Long Island City,40.7447,-73.9485,75,70,82
+Greenpoint,40.7303,-73.9515,68,60,78
+Sunset Park,40.6455,-74.0124,55,40,65
+Flushing,40.7675,-73.8331,45,80,60
+Upper East Side,40.7736,-73.9566,35,90,55
+Crown Heights,40.6708,-73.9433,88,42,85
+Bed-Stuy,40.6872,-73.9418,82,48,82
+Hoboken,40.7440,-74.0324,70,65,75
+Staten Island,40.5795,-74.1502,30,30,40
